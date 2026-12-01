@@ -40,6 +40,7 @@ milestone("v5.0.8", "2025-06-02", $data, $vpos);
 milestone("v5.0.9", "2025-10-29", $data, $vpos);
 milestone("v5.0.10", "2026-02-24", $data, $vpos);
 milestone("v5.0.11", "2026-09-17", $data, $vpos);
+milestone("v5.0.12rc1", "2026-11-23", $data, $vpos);
 
 // Party on
 $graph->CreateSimple($data);
