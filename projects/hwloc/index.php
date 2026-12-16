@@ -188,7 +188,7 @@ The following langages also have dedicated bindings:
   <b>Perl</b> <a href="http://search.cpan.org/~bka/Sys-Hwloc-0.10/">on CPAN</a> (thanks to Bernd Kallies).
  </li>
  <li>
-  <b>Rust</b> <a href="https://github.com/daschl/hwloc-rs">on GitHub</a> (thanks to Michael Nitschinger).
+  <b>Rust</b> <a href="https://github.com/HadrienG2/hwlocality">on GitHub</a> (thanks to Hadrien Grasland).
  </li>
 </ul>
 </p>
