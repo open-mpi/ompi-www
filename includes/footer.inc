@@ -35,12 +35,8 @@ if (!isset($topurl) || $topurl == "") {
       <col>
         <tr>
           <td class="footer" align="LEFT" height="36" width="33%">
-	  <table><tr><td class="footer"><a href="http://spi-inc.org/"><img height="35"
-src="<?php print($topdir); ?>/images/spi-logo.svg"></a></td>
-                 <td class="footer"><a href="http://spi-inc.org/projects/open-mpi/">Open MPI is an Associated
-Project</a><br /> of the
-<a href="http://spi-inc.org/">Software in the Public Interest</a>
-non-profit organization</td></tr></table>
+Copyright LF Charities, Inc.<br>
+For web site terms of use, trademark policy and other project policies please see <a href="https://lf-charities.org/policies/">https://lf-charities.org/policies/</a>.
           </td>
           <td class="footer" align="CENTER" height="36" width="33%">
             <?php print_mailto("open-mpi.org", "the-web-maintainer", "Contact the Open MPI webmaster"); ?>
